@@ -1,4 +1,4 @@
-# 👋 Hi, I’m Maria Alexandra Ntountou
+# 👋 Hi, I’m Maria Alexandra Ntontou
 
 ## 🚀 About me
 - 💻 **Computer Science student & Researcher**, passionate about building intelligent systems and efficient software.
