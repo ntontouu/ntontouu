@@ -37,4 +37,4 @@ Here is a selection of my key repositories spanning machine learning, networking
 ## 📫 Connect with me
 * 💼 **LinkedIn:** [Μαρία - Αλεξάνδρα Ντόντου]([https://www.linkedin.com](https://www.linkedin.com/in/%CE%BC%CE%B1%CF%81%CE%AF%CE%B1-%CE%B1%CE%BB%CE%B5%CE%BE%CE%AC%CE%BD%CE%B4%CF%81%CE%B1-%CE%BD%CF%84%CF%8C%CE%BD%CF%84%CE%BF%CF%85-2aa289289/))
 * 📸 **Instagram:** [@ntontouu](https://www.instagram.com/ntontouu)
-* 📘 **Facebook:** [Maria Alexandra Ntountou]([https://www.facebook.com](https://www.facebook.com/ntontou))
+* 📘 **Facebook:** [Maria Alexandra Ntontou]([https://www.facebook.com](https://www.facebook.com/ntontou))
